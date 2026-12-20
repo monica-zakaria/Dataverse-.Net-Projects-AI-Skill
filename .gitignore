@@ -1,0 +1,73 @@
+## .NET / Visual Studio
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Ll]og/
+[Ll]ogs/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+*.rsuser
+
+## Build results / packages
+*.nupkg
+*.snupkg
+packages/
+!**/packages/build/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+publish/
+*.pubxml
+*.publishproj
+
+## Test results
+[Tt]est[Rr]esult*/
+*.trx
+coverage*.json
+coverage*.xml
+*.coverage
+*.coveragexml
+
+## Rider / VS Code
+.idea/
+*.sln.iml
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+## Dataverse / Power Platform
+*.snk.bak
+.pac/
+**/bin/**/*.zip
+solution*.zip
+*_managed.zip
+*.cdsproj.user
+
+## Secrets and local config
+.env
+.env.*
+appsettings.Development.json
+appsettings.Local.json
+local.settings.json
+secrets.json
+*.pfx
+connectionstrings.config
+
+## OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+## Node (for PCF / tooling)
+node_modules/
+out/
+generated/
